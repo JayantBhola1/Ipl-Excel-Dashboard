@@ -1,2 +1,3 @@
-# Ipl-Excel-Dashboard
-Ipl Excel Dashboard
+<p align="center">
+  <img src="" width="500">
+</p>
